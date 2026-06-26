@@ -1,3 +1,3 @@
 # satyanshi
 this is my first git repository
-Author- Satyanshi Pandey
+Author- Satyanshi Pandey (sats)
